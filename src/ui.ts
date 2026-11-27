@@ -15,7 +15,7 @@ const STYLE = `
     font-family: system-ui, -apple-system, 'Segoe UI', sans-serif;
     position: fixed;
     right: 14px;
-    bottom: 14px;
+    bottom: 90px;
     z-index: 99999;
   }
   .wrap { position: relative; }
